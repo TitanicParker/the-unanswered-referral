@@ -2,6 +2,8 @@
 
 A case overview and supporting documents for independent legal review of a June–July 2017 neurological referral, the subsequent treatment of painful, abnormal feet, and the hospital's later response to questions about the original assessment.
 
+**Consolidated case:** [Read the full case and Appendices A–C online](reader.html?file=The_Unanswered_Referral_Consolidated_The_Case.md) · [Original Markdown](The_Unanswered_Referral_Consolidated_The_Case.md) (contains sensitive clinical information)
+
 **Start here:** [Read the 50 foundational statements in the phone-friendly reader](supporting.html?document=foundations) · [Open the landing page](index.html)  
 **Published reading address, once GitHub Pages is active:** https://titanicparker.github.io/the-unanswered-referral/
 
